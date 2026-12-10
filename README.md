@@ -26,3 +26,8 @@ $$\LARGE {\textbf{\color{#009C3B} CRISP-DM} \space \textbf{\color{#009C3B} •} 
 
 
 $$\LARGE {\textbf{\color{#009C3B} CRISP-DM} \space \textbf{\color{#3D7BD9} •} \space \textbf{\color{#FFC400} Big Data} \space \textbf{\color{#3D7BD9} •} \space \textbf{\color{#009C3B} Medallion Architecture} \space \textbf{\color{#3D7BD9} •} \space \textbf{\color{#FFC400} NLP} \space \textbf{\color{#3D7BD9} •} \space \textbf{\color{#009C3B} Responsible AI} \space \textbf{\color{#3D7BD9} •} \space \textbf{\color{#FFC400} Regulatory Awareness}}$$
+
+
+#
+
+$$\LARGE {\textbf{\color{#009C3B} CRISP-DM} \space \textbf{\color{#009C3B} •} \space \textbf{\color{#FFC400} Hybrid Search} \space \textbf{\color{gray} •} \space \textbf{\color{#009C3B} Medallion Big Data Architecture} \space \textbf{\color{#009C3B} •} \space \textbf{\color{#FFC400} PT-BR Sentiment} \space \textbf{\color{gray} •} \space \textbf{\color{#009C3B} RAG Assistant} \space \textbf{\color{#009C3B} •} \space \textbf{\color{#FFC400} Responsible AI}}$$
