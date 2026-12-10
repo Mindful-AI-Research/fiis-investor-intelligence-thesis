@@ -1,1 +1,15 @@
-# fiis-investor-intelligence-thesis
+
+$$\Huge {\textbf{\color{#009C3B} CRISP-DM} \space \textbf{\color{gray} •} \space \textbf{\color{#FFC400} Medallion Architecture} \space \textbf{\color{gray} •} \space \textbf{\color{#3D7BD9} NLP} \space \textbf{\color{gray} •} \space \textbf{\color{#009C3B} Responsible AI} \space \textbf{\color{gray} •} \space \textbf{\color{#FFC400} Regulatory Awareness}}$$
+
+#
+
+$$\Huge {\textbf{\color{#009C3B} CRISP-DM} \space \textbf{\color{gray} •} \space \textbf{\color{#FFC400} Big Data} \space \textbf{\color{gray} •} \space \textbf{\color{#3D7BD9} Medallion Architecture}}$$
+
+$$\Huge {\textbf{\color{#009C3B} NLP} \space \textbf{\color{gray} •} \space \textbf{\color{#FFC400} Responsible AI} \space \textbf{\color{gray} •} \space \textbf{\color{#3D7BD9} Regulatory Awareness}}$$
+
+
+
+#
+
+
+$$\LARGE {\textbf{\color{#009C3B} CRISP-DM} \space \textbf{\color{gray} •} \space \textbf{\color{#FFC400} Big Data} \space \textbf{\color{gray} •} \space \textbf{\color{#3D7BD9} Medallion Architecture} \space \textbf{\color{gray} •} \space \textbf{\color{#009C3B} NLP} \space \textbf{\color{gray} •} \space \textbf{\color{#FFC400} Responsible AI} \space \textbf{\color{gray} •} \space \textbf{\color{#3D7BD9} Regulatory Awareness}}$$
