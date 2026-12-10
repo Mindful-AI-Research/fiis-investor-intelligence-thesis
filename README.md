@@ -3,7 +3,7 @@ $$\Huge {\textbf{\color{#009C3B} CRISP-DM} \space \textbf{\color{#009C3B} •} \
 
 $$\Large {\textbf{\color{#009C3B} NLP} \space \textbf{\color{#009C3B} •} \space \textbf{\color{#FFC400} PT-BR Sentiment} \space \textbf{\color{gray} •} \space \textbf{\color{#009C3B} Responsible AI} \space \textbf{\color{#009C3B} •} \space \textbf{\color{#FFC400} Regulatory Awareness}}$$
 
-AA#
+#
 
 
 
