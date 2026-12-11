@@ -15,7 +15,7 @@
 <br><br>
 
 <!-- ========= START REPO TITLE ========= -->
-# <p align="center"> 🇧🇷 [Investor Intelligence Platform for Brazilian REITs (FIIs)]() -  </p>
+## <p align="center"> 🇧🇷 [Investor Intelligence Platform for Brazilian REITs (FIIs)]() -  </p>
 ### <p align="center"> AI-Powered Market Intelligence · Behavioral Analytics · Sentiment Analysis </p>
 
 <br>
