@@ -9,7 +9,7 @@
 <!-- ========= END LANGUAGE BUTTON ========= -->
 
 <!-- ========= START REPO TITLE ========= -->
-# <p align="center"> 🇧🇷 [Investor Intelligence Platform for Brazilian REITs (FIIs)]() </p>
+# <p align="center"> 🇧🇷 [Investor Intelligence Platform for Brazilian REITs (FIIs)]() -  </p>
 ### <p align="center"> AI-Powered Market Intelligence · Behavioral Analytics · Sentiment Analysis </p>
 
 <br>
@@ -89,13 +89,15 @@ $$\Large {\textbf{\color{#009C3B} NLP} \space \textbf{\color{gray} •} \space \
 
 <!-- ========= START Institutional INFO ========= -->
 [**Institution:**]() Pontifical Catholic University of São Paulo (PUC-SP)  <br>
-[**School**:]() FACEI — Faculty of Exact Sciences and Informatics <br>
-[**Bachelor’s Program:**]() Human-Centerd AI & Data Science    <br>
-[**Course:**]() AI Security, Cybersecurity & Social Engineering   <br>
-[**Methodology:**]()  CRISP-DM (Cross-Industry Standard Process for Data Mining)  <br>
-**Advisor**  [✨ Eric Bacconi]()
-**Professors** [✨ Carlos Eduardo Paes](https://www.linkedin.com/in/carlos-eduardo-de-barros-paes-ph-d-7b137a4/)  and  [✨ Eduardo Savino Gomes]() <br>
-**Author:** [Fabiana ⚡️ Campanari](https://linktr.ee/fabianacampanari) 
+[**School**:]() FACEI — Faculty of Exact Sciences and Informatics  <br>
+[**Bachelor's Program:**]() Human-Centered AI & Data Science  <br>
+[**Course:**]() AI Security, Cybersecurity, Social Engineering, Big Data, and Distributed Computing  <br>
+[**Undergraduate Thesis (TCC):**]() AI Security, Cybersecurity, Social Engineering, Big Data, and Distributed Computing  <br>
+[**Methodology:**]() CRISP-DM (Cross-Industry Standard Process for Data Mining)  <br>
+**Advisor** [✨ Prof. Dr. Erick Bacconi](https://www.linkedin.com/in/eric-bacconi-423137/)  <br>
+**Professors** [✨ Carlos Eduardo Paes](https://www.linkedin.com/in/carlos-eduardo-de-barros-paes-ph-d-7b137a4/) and [✨ Eduardo Savino Gomes]()  <br>
+**Author:** [Fabiana ⚡️ Campanari](https://linktr.ee/fabianacampanari)
+
 
 <br>
 
