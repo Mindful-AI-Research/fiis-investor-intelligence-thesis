@@ -71,17 +71,21 @@ $$\Large {\textbf{\color{#009C3B} NLP} \space \textbf{\color{gray} •} \space \
  <br><br>
 <!-- ========= END PUC GIF ========= -->
 
-<!-- ========= START INFORMAÇÕES INSTITUCIONAIS ========= -->
-[**Instituição:**]() Pontifícia Universidade Católica de São Paulo (PUC-SP) <br>
-[**Unidade Acadêmica:**]() Faculdade de Ciências Exatas e Tecnologia (FCET/FACEI) <br>
-[**Programa de Graduação:**]() Bacharelado em Ciência de Dados e IA Centrada no Ser Humano <br>
-[**Disciplina de Origem:**]()   <br>
-[**Área Técnica:**]()   <br>
-[**Tecnologia Principal:**]()   <br>
-[**Projeto:**]()  <br>
-[Advisor]✨ **Prof. Rooney Ribeiro [RAlbuquerque Coelho**](https://www.linkedin.com/in/rooney-coelho-320857182/), o projeto foi posteriormente ampliado para uma iniciativa de pesquisa aplicada. <br>
-[**Autora e Pesquisadora:**]() [Fabiana ⚡️ Campanari](https://linktr.ee/fabianacampanari) <br>
+<!-- ========= START Institutional INFO ========= -->
+[**Institution:**]() Pontifical Catholic University of São Paulo (PUC-SP)  <br>
+[**School**:]() FACEI — Faculty of Exact Sciences and Informatics <br>
+[**Bachelor’s Program:**]() Human-Centerd AI & Data Science    <br>
+[**Course:**]() AI Security, Cybersecurity & Social Engineering   <br>
+[**Methodology:**]()  CRISP-DM (Cross-Industry Standard Process for Data Mining)  <br>
+**Professors** [✨ Carlos Eduardo Paes](https://www.linkedin.com/in/carlos-eduardo-de-barros-paes-ph-d-7b137a4/)  and  [✨ Eduardo Savino Gomes]() <br>
+**Author:** [Fabiana ⚡️ Campanari](https://linktr.ee/fabianacampanari) 
 
+<br>
+
+#
+
+<br><br><br>
+<!-- ========= END Institutional INFO ========= -->
 
 <br><br>
 
