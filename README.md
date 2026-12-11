@@ -25,6 +25,7 @@ $$\Huge {\textbf{\color{#009C3B} CRISP-DM} \space \textbf{\color{gray} •} \spa
 
 $$\Large {\textbf{\color{#009C3B} NLP} \space \textbf{\color{gray} •} \space \textbf{\color{#FFC400} PT-BR Sentiment} \space \textbf{\color{gray} •} \space \textbf{\color{#009C3B} Responsible AI} \space \textbf{\color{gray} •} \space \textbf{\color{#FFC400} Regulatory Awareness}}$$
 
+<br><br>
 
 #### <p align="center">An institutional-grade solution designed to monitor, structure, rank, and interpret signals from Brazilian REITs (FIIs), leveraging financial media, research portals, and investor communities.
 </p>
@@ -35,7 +36,11 @@ $$\Large {\textbf{\color{#009C3B} NLP} \space \textbf{\color{gray} •} \space \
 
 ###### <p align="center">Big Data [•]() PySpark [•]() MapReduce [•]() NLP[•]() TF-IDF [•]() BM25 [•]() Hybrid Retrieval [•]() FAISS + Multilingual Embeddings [•]() Web Scraping [•]() TOFU/MOFU/BOFU [•]() CRISP-DM [•]() FastAPI [•]() Streamlit [•]() Responsible AI [•]() LGPD [•]() EU AI Act Alignment</p>
 
-<br><br><br><br>
+<br><br>
+
+
+
+<br><br>
 <!-- ========= END REPO TITLE ========= -->
 
 <!-- ========= START TEASER ========= -->
@@ -77,6 +82,7 @@ $$\Large {\textbf{\color{#009C3B} NLP} \space \textbf{\color{gray} •} \space \
 [**Bachelor’s Program:**]() Human-Centerd AI & Data Science    <br>
 [**Course:**]() AI Security, Cybersecurity & Social Engineering   <br>
 [**Methodology:**]()  CRISP-DM (Cross-Industry Standard Process for Data Mining)  <br>
+**Advisor**  [✨ Eric Bacconi]()
 **Professors** [✨ Carlos Eduardo Paes](https://www.linkedin.com/in/carlos-eduardo-de-barros-paes-ph-d-7b137a4/)  and  [✨ Eduardo Savino Gomes]() <br>
 **Author:** [Fabiana ⚡️ Campanari](https://linktr.ee/fabianacampanari) 
 
