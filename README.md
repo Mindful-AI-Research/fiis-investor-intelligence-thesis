@@ -7,6 +7,12 @@
 
 
 <!-- ========= END LANGUAGE BUTTON ========= -->
+<div align="center">
+  <img width="680" height="180" alt="title-fiis-brasil" src="https://github.com/user-attachments/assets/7348378c-2ceb-4734-baba-2f9f85530331">
+</div>
+
+
+<br><br>
 
 <!-- ========= START REPO TITLE ========= -->
 # <p align="center"> 🇧🇷 [Investor Intelligence Platform for Brazilian REITs (FIIs)]() -  </p>
