@@ -195,7 +195,7 @@ $$\Large {\textbf{\color{#009C3B} NLP} \space \textbf{\color{gray} •} \space \
 
 <br>
 
-### <p align="center"> <img src="https://github.com/user-attachments/assets/517fc573-7607-4c5d-82a7-38383cc0537d" />
+### <p align="center"> <img src="https://github.com/user-attachments/assets/2676a499-a21c-483f-982e-238b19be1e5e" />
 
 
 <br><br>
