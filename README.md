@@ -214,4 +214,8 @@ $$\Large {\textbf{\color{#009C3B} NLP} \space \textbf{\color{gray} •} \space \
   
 #
  
-##### <p align="center">Copyright 2026 Mindful-AI-Assistants. Code released under the  [MIT license.](https://github.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/blob/4586f556d93b38ac3a9f81fbe8a73e4c58daa88f/LICENSE.md)
+<p align="center">
+Copyright © 2026 Fabiana Campanari · Mindful AI Research.<br>
+Licensed under the <a href="https://www.gnu.org/licenses/agpl-3.0.html">GNU AGPL-3.0</a>.<br>
+Commercial licensing available: <a href="mailto:mindful-ai-lab@proton.me">mindful-ai-lab@proton.me</a>
+</p>
