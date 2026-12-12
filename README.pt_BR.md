@@ -4,21 +4,6 @@
 
 <br><br>
 
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -33,6 +18,32 @@
 
 
 <br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br><br>
 <br><br>
 <br><br>
 <br><br>
@@ -45,11 +56,36 @@
 <br><br>
 <br><br>
 
+
+
+
+
+## 💌 [Let the data flow... Ping Us !](mailto:fabicampanari@proton.me)
+
+<br>
+
+
+#### <p align="center">  🛸๋ My Contacts [Hub](https://linktr.ee/fabianacampanari)
+
+
+<br>
 
 ### <p align="center"> <img src="https://github.com/user-attachments/assets/2676a499-a21c-483f-982e-238b19be1e5e" />
 
 
 <br><br>
+
+<p align="center">  ────────────── ⊹🔭๋ ──────────────
+
+<!--
+<p align="center">  ────────────── 🛸๋*ੈ✩* 🔭*ੈ₊ ──────────────
+-->
+
+<br>
+
+<p align="center"> ➣➢➤ <a href="#top">Back to Top </a>
+  
+
 
 #
 
