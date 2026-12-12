@@ -210,12 +210,15 @@ $$\Large {\textbf{\color{#009C3B} NLP} \space \textbf{\color{gray} •} \space \
 
 <p align="center"> ➣➢➤ <a href="#top">Back to Top </a>
   
-
+<br><br>
   
 #
- 
+
+
 <p align="center">
+<sub>
 Copyright © 2026 Fabiana Campanari · Mindful AI Research.<br>
 Licensed under the <a href="https://www.gnu.org/licenses/agpl-3.0.html">GNU AGPL-3.0</a>.<br>
 Commercial licensing available: <a href="mailto:mindful-ai-lab@proton.me">mindful-ai-lab@proton.me</a>
-</p>
+</sub>
+</p> 
