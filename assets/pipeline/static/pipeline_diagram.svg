@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 984" width="720" height="984" role="img" aria-labelledby="t d" lang="en" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">FII Intelligence Platform pipeline</title>
+<desc id="d">End-to-end flow: sources, Bronze, Silver, Gold, serving and LLM.</desc>
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00d2ff"/><stop offset="1" stop-color="#0b6f8f"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d28a4a"/><stop offset="1" stop-color="#a85a4a"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c7cdd8"/><stop offset="1" stop-color="#7c8794"/></linearGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2d27a"/><stop offset="1" stop-color="#c9992f"/></linearGradient>
+<linearGradient id="g5" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#0f8f80"/></linearGradient>
+<linearGradient id="g6" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b56cff"/><stop offset="1" stop-color="#7a3fd0"/></linearGradient>
+<linearGradient id="g7" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00d2ff"/><stop offset="1" stop-color="#0b6f8f"/></linearGradient>
+<linearGradient id="g8" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d28a4a"/><stop offset="1" stop-color="#a85a4a"/></linearGradient>
+<linearGradient id="g9" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c7cdd8"/><stop offset="1" stop-color="#7c8794"/></linearGradient>
+<linearGradient id="g10" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2d27a"/><stop offset="1" stop-color="#c9992f"/></linearGradient>
+<linearGradient id="g11" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#0f8f80"/></linearGradient>
+<linearGradient id="g12" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b56cff"/><stop offset="1" stop-color="#7a3fd0"/></linearGradient>
+<radialGradient id="gBg" cx=".5" cy=".25" r=".95"><stop offset="0" stop-color="#0a1115"/><stop offset="1" stop-color="#040608"/></radialGradient>
+<linearGradient id="gFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d141b"/><stop offset="1" stop-color="#080c11"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4"/></filter>
+<filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity=".55"/></filter>
+<linearGradient id="g13" gradientUnits="userSpaceOnUse" x1="0" y1="96.0" x2="0" y2="172.0"><stop offset="0" stop-color="#00d2ff"/><stop offset="1" stop-color="#d28a4a"/></linearGradient>
+<linearGradient id="g14" gradientUnits="userSpaceOnUse" x1="0" y1="96.0" x2="0" y2="172.0"><stop offset="0" stop-color="#00d2ff"/><stop offset="1" stop-color="#d28a4a"/></linearGradient>
+<linearGradient id="g15" gradientUnits="userSpaceOnUse" x1="0" y1="96.0" x2="0" y2="172.0"><stop offset="0" stop-color="#00d2ff"/><stop offset="1" stop-color="#d28a4a"/></linearGradient>
+<linearGradient id="g16" gradientUnits="userSpaceOnUse" x1="0" y1="218.0" x2="0" y2="304.0"><stop offset="0" stop-color="#d28a4a"/><stop offset="1" stop-color="#c7cdd8"/></linearGradient>
+<linearGradient id="g17" gradientUnits="userSpaceOnUse" x1="0" y1="350.0" x2="0" y2="426.0"><stop offset="0" stop-color="#c7cdd8"/><stop offset="1" stop-color="#f2d27a"/></linearGradient>
+<linearGradient id="g18" gradientUnits="userSpaceOnUse" x1="0" y1="350.0" x2="0" y2="426.0"><stop offset="0" stop-color="#c7cdd8"/><stop offset="1" stop-color="#f2d27a"/></linearGradient>
+<linearGradient id="g19" gradientUnits="userSpaceOnUse" x1="0" y1="350.0" x2="0" y2="426.0"><stop offset="0" stop-color="#c7cdd8"/><stop offset="1" stop-color="#f2d27a"/></linearGradient>
+<linearGradient id="g20" gradientUnits="userSpaceOnUse" x1="0" y1="474.0" x2="0" y2="510.0"><stop offset="0" stop-color="#f2d27a"/><stop offset="1" stop-color="#f2d27a"/></linearGradient>
+<linearGradient id="g21" gradientUnits="userSpaceOnUse" x1="0" y1="482.0" x2="0" y2="510.0"><stop offset="0" stop-color="#f2d27a"/><stop offset="1" stop-color="#f2d27a"/></linearGradient>
+<linearGradient id="g22" gradientUnits="userSpaceOnUse" x1="0" y1="474.0" x2="0" y2="510.0"><stop offset="0" stop-color="#f2d27a"/><stop offset="1" stop-color="#f2d27a"/></linearGradient>
+<linearGradient id="g23" gradientUnits="userSpaceOnUse" x1="0" y1="482.0" x2="0" y2="510.0"><stop offset="0" stop-color="#f2d27a"/><stop offset="1" stop-color="#f2d27a"/></linearGradient>
+<linearGradient id="g24" gradientUnits="userSpaceOnUse" x1="0" y1="482.0" x2="0" y2="510.0"><stop offset="0" stop-color="#f2d27a"/><stop offset="1" stop-color="#f2d27a"/></linearGradient>
+<linearGradient id="g25" gradientUnits="userSpaceOnUse" x1="0" y1="558.0" x2="0" y2="632.0"><stop offset="0" stop-color="#f2d27a"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+<linearGradient id="g26" gradientUnits="userSpaceOnUse" x1="0" y1="678.0" x2="0" y2="708.0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+<linearGradient id="g27" gradientUnits="userSpaceOnUse" x1="0" y1="678.0" x2="0" y2="708.0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+<linearGradient id="g28" gradientUnits="userSpaceOnUse" x1="400.0" y1="0" x2="320.0" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+<linearGradient id="g29" gradientUnits="userSpaceOnUse" x1="0" y1="754.0" x2="0" y2="832.0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#b56cff"/></linearGradient>
+<linearGradient id="g30" gradientUnits="userSpaceOnUse" x1="180.0" y1="0" x2="196.0" y2="0"><stop offset="0" stop-color="#b56cff"/><stop offset="1" stop-color="#b56cff"/></linearGradient>
+<linearGradient id="g31" gradientUnits="userSpaceOnUse" x1="352.0" y1="0" x2="368.0" y2="0"><stop offset="0" stop-color="#b56cff"/><stop offset="1" stop-color="#b56cff"/></linearGradient>
+<linearGradient id="g32" gradientUnits="userSpaceOnUse" x1="524.0" y1="0" x2="540.0" y2="0"><stop offset="0" stop-color="#b56cff"/><stop offset="1" stop-color="#b56cff"/></linearGradient>
+</defs>
+<style>
+text{font-family:Inter,"Segoe UI",Helvetica,Arial,sans-serif}
+.cl{font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.t1{font-size:12.5px;font-weight:600;fill:#F1F5F9}
+.t2{font-size:10.5px;fill:#94A3B8}
+.ft{font-size:10.5px;fill:#7C8A99;font-style:italic}
+.fz{font-size:10px;fill:#94A3B8;letter-spacing:.06em}
+.flow{stroke-width:.9;fill:none;stroke-dasharray:5 5;animation:pipelineFlow .9s linear infinite}
+.dot{stroke-width:1.6;fill:none;stroke-linecap:round;stroke-dasharray:.1 4.2;opacity:.9}
+.under{stroke-width:2.2;fill:none;opacity:.14;filter:url(#glow);animation:breathe 4.5s ease-in-out infinite}
+@keyframes pipelineFlow{to{stroke-dashoffset:-20}}
+@keyframes breathe{0%,100%{opacity:.08}50%{opacity:.24}}
+@media (prefers-reduced-motion:reduce){.flow,.under{animation:none}}
+</style>
+<rect width="720" height="984" fill="url(#gBg)"/>
+<rect x="10" y="10" width="700" height="98" rx="14" fill="#0b1117" fill-opacity=".55" stroke="#00d2ff" stroke-opacity=".18"/>
+<rect x="24" y="19" width="140" height="20" rx="10" fill="#00d2ff" fill-opacity=".14" stroke="url(#g1)" stroke-width=".8"/>
+<text class="cl" x="94" y="33" text-anchor="middle" fill="url(#g7)">SOURCES · 20</text>
+<rect x="24" y="48" width="212" height="48" rx="8" fill="url(#gFill)" stroke="url(#g1)" stroke-width="1" filter="url(#shadow)"/>
+<text class="t1" x="130.0" y="69.0" text-anchor="middle">11 RSS feeds</text>
+<text class="t2" x="130.0" y="85.0" text-anchor="middle">feedparser · 6 + 5 sources</text>
+<rect x="254" y="48" width="212" height="48" rx="8" fill="url(#gFill)" stroke="url(#g1)" stroke-width="1" stroke-dasharray="4 3" filter="url(#shadow)"/>
+<text class="t1" x="360.0" y="69.0" text-anchor="middle">8 portals (scraping)</text>
+<text class="t2" x="360.0" y="85.0" text-anchor="middle">requests + BS4 · academic only</text>
+<rect x="484" y="48" width="212" height="48" rx="8" fill="url(#gFill)" stroke="url(#g1)" stroke-width="1" filter="url(#shadow)"/>
+<text class="t1" x="590.0" y="69.0" text-anchor="middle">1 social/aggregated source</text>
+<text class="t2" x="590.0" y="85.0" text-anchor="middle">PRAW → Google News → frozen</text>
+<rect x="10" y="134" width="700" height="96" rx="14" fill="#0b1117" fill-opacity=".55" stroke="#d28a4a" stroke-opacity=".18"/>
+<rect x="24" y="143" width="85" height="20" rx="10" fill="#d28a4a" fill-opacity=".14" stroke="url(#g2)" stroke-width=".8"/>
+<text class="cl" x="67" y="157" text-anchor="middle" fill="url(#g8)">BRONZE</text>
+<rect x="150" y="172" width="420" height="46" rx="8" fill="url(#gFill)" stroke="url(#g2)" stroke-width="1" filter="url(#shadow)"/>
+<text class="t1" x="360.0" y="192.0" text-anchor="middle">NB01 — Ingestion → data/external/</text>
+<text class="t2" x="360.0" y="208.0" text-anchor="middle">17 fields · article_id = SHA-256(url) · only step with network</text>
+<path class="under" d="M130.0,96.0C130.0,134.0 360.0,134.0 360.0,164.0" stroke="url(#g13)" style="animation-delay:0.13s"/>
+<path class="flow" d="M130.0,96.0C130.0,134.0 360.0,134.0 360.0,164.0" stroke="url(#g13)" style="animation-delay:0.13s"/>
+<polygon points="360.0,172.0 357.2,164.0 362.8,164.0" fill="#d28a4a" stroke="#d28a4a" stroke-width=".3" stroke-linejoin="round"/>
+<path class="under" d="M360.0,96.0C360.0,134.0 360.0,134.0 360.0,164.0" stroke="url(#g14)" style="animation-delay:0.26s"/>
+<path class="flow" d="M360.0,96.0C360.0,134.0 360.0,134.0 360.0,164.0" stroke="url(#g14)" style="animation-delay:0.26s"/>
+<polygon points="360.0,172.0 357.2,164.0 362.8,164.0" fill="#d28a4a" stroke="#d28a4a" stroke-width=".3" stroke-linejoin="round"/>
+<path class="under" d="M590.0,96.0C590.0,134.0 360.0,134.0 360.0,164.0" stroke="url(#g15)" style="animation-delay:0.39s"/>
+<path class="flow" d="M590.0,96.0C590.0,134.0 360.0,134.0 360.0,164.0" stroke="url(#g15)" style="animation-delay:0.39s"/>
+<polygon points="360.0,172.0 357.2,164.0 362.8,164.0" fill="#d28a4a" stroke="#d28a4a" stroke-width=".3" stroke-linejoin="round"/>
+<rect x="10" y="266" width="700" height="96" rx="14" fill="#0b1117" fill-opacity=".55" stroke="#c7cdd8" stroke-opacity=".18"/>
+<rect x="24" y="275" width="85" height="20" rx="10" fill="#c7cdd8" fill-opacity=".14" stroke="url(#g3)" stroke-width=".8"/>
+<text class="cl" x="67" y="289" text-anchor="middle" fill="url(#g9)">SILVER</text>
+<rect x="150" y="304" width="420" height="46" rx="8" fill="url(#gFill)" stroke="url(#g3)" stroke-width="1" filter="url(#shadow)"/>
+<text class="t1" x="360.0" y="324.0" text-anchor="middle">NB02 — Cleaning + 3 quality gates</text>
+<text class="t2" x="360.0" y="340.0" text-anchor="middle">G1 ids · G2 ≥ 30 words · G3 dedup → 20 columns</text>
+<path class="under" d="M360.0,218.0C360.0,261.0 360.0,261.0 360.0,296.0" stroke="url(#g16)" style="animation-delay:0.52s"/>
+<path class="flow" d="M360.0,218.0C360.0,261.0 360.0,261.0 360.0,296.0" stroke="url(#g16)" style="animation-delay:0.52s"/>
+<polygon points="360.0,304.0 357.2,296.0 362.8,296.0" fill="#c7cdd8" stroke="#c7cdd8" stroke-width=".3" stroke-linejoin="round"/>
+<line x1="26" y1="248" x2="694" y2="248" stroke="#00d2ff" stroke-opacity=".55" stroke-width=".8" stroke-dasharray="2 4"/>
+<rect x="192" y="239" width="335" height="18" rx="9" fill="#0a1115" stroke="#00d2ff" stroke-opacity=".55" stroke-width=".8"/>
+<text class="fz" x="360.0" y="252" text-anchor="middle">FREEZE — from NB02 on, reads only data/external/</text>
+<rect x="10" y="388" width="700" height="180" rx="14" fill="#0b1117" fill-opacity=".55" stroke="#f2d27a" stroke-opacity=".18"/>
+<rect x="24" y="397" width="67" height="20" rx="10" fill="#f2d27a" fill-opacity=".14" stroke="url(#g4)" stroke-width=".8"/>
+<text class="cl" x="57" y="411" text-anchor="middle" fill="url(#g10)">GOLD</text>
+<rect x="24" y="426" width="212" height="48" rx="8" fill="url(#gFill)" stroke="url(#g4)" stroke-width="1" filter="url(#shadow)"/>
+<text class="t1" x="130.0" y="447.0" text-anchor="middle">NB03 — MapReduce</text>
+<text class="t2" x="130.0" y="463.0" text-anchor="middle">word count · negative context</text>
+<rect x="254" y="426" width="212" height="56" rx="8" fill="url(#gFill)" stroke="url(#g4)" stroke-width="1" filter="url(#shadow)"/>
+<text class="t1" x="360.0" y="443" text-anchor="middle">NB04 — Hybrid</text>
+<text class="t2" x="360.0" y="457" text-anchor="middle">TF-IDF + BM25 + FAISS*</text>
+<text class="t2" x="360.0" y="469" text-anchor="middle">0.20 / 0.30 / 0.50</text>
+<rect x="484" y="426" width="212" height="48" rx="8" fill="url(#gFill)" stroke="url(#g4)" stroke-width="1" filter="url(#shadow)"/>
+<text class="t1" x="590.0" y="447.0" text-anchor="middle">NB05 — PT-BR lexicon</text>
+<text class="t2" x="590.0" y="463.0" text-anchor="middle">76 terms · 6 signal flags</text>
+<rect x="24" y="510" width="212" height="48" rx="8" fill="url(#gFill)" stroke="url(#g4)" stroke-width="1" filter="url(#shadow)"/>
+<text class="t1" x="130.0" y="531.0" text-anchor="middle">NB08 — Evaluation</text>
+<text class="t2" x="130.0" y="547.0" text-anchor="middle">ablation (H1) · lexicon (H2)</text>
+<rect x="254" y="510" width="212" height="48" rx="8" fill="url(#gFill)" stroke="url(#g4)" stroke-width="1" filter="url(#shadow)"/>
+<text class="t1" x="360.0" y="531.0" text-anchor="middle">NB06 — Marketing Intel.</text>
+<text class="t2" x="360.0" y="547.0" text-anchor="middle">MI Score · valuation · funnel</text>
+<rect x="484" y="510" width="212" height="48" rx="8" fill="url(#gFill)" stroke="url(#g4)" stroke-width="1" filter="url(#shadow)"/>
+<text class="t1" x="590.0" y="531.0" text-anchor="middle">NB09 — Similarity</text>
+<text class="t2" x="590.0" y="547.0" text-anchor="middle">per-fund centroids (RQ3)</text>
+<path class="under" d="M360.0,350.0C360.0,388.0 130.0,388.0 130.0,418.0" stroke="url(#g17)" style="animation-delay:0.65s"/>
+<path class="flow" d="M360.0,350.0C360.0,388.0 130.0,388.0 130.0,418.0" stroke="url(#g17)" style="animation-delay:0.65s"/>
+<polygon points="130.0,426.0 127.2,418.0 132.8,418.0" fill="#f2d27a" stroke="#f2d27a" stroke-width=".3" stroke-linejoin="round"/>
+<path class="under" d="M360.0,350.0C360.0,388.0 360.0,388.0 360.0,418.0" stroke="url(#g18)" style="animation-delay:0.00s"/>
+<path class="flow" d="M360.0,350.0C360.0,388.0 360.0,388.0 360.0,418.0" stroke="url(#g18)" style="animation-delay:0.00s"/>
+<polygon points="360.0,426.0 357.2,418.0 362.8,418.0" fill="#f2d27a" stroke="#f2d27a" stroke-width=".3" stroke-linejoin="round"/>
+<path class="under" d="M360.0,350.0C360.0,388.0 590.0,388.0 590.0,418.0" stroke="url(#g19)" style="animation-delay:0.13s"/>
+<path class="flow" d="M360.0,350.0C360.0,388.0 590.0,388.0 590.0,418.0" stroke="url(#g19)" style="animation-delay:0.13s"/>
+<polygon points="590.0,426.0 587.2,418.0 592.8,418.0" fill="#f2d27a" stroke="#f2d27a" stroke-width=".3" stroke-linejoin="round"/>
+<path class="under" d="M130.0,474.0C130.0,492.0 360.0,492.0 360.0,502.0" stroke="url(#g20)" style="animation-delay:0.26s"/>
+<path class="flow" d="M130.0,474.0C130.0,492.0 360.0,492.0 360.0,502.0" stroke="url(#g20)" style="animation-delay:0.26s"/>
+<polygon points="360.0,510.0 357.2,502.0 362.8,502.0" fill="#f2d27a" stroke="#f2d27a" stroke-width=".3" stroke-linejoin="round"/>
+<path class="under" d="M360.0,482.0C360.0,496.0 360.0,496.0 360.0,502.0" stroke="url(#g21)" style="animation-delay:0.39s"/>
+<path class="flow" d="M360.0,482.0C360.0,496.0 360.0,496.0 360.0,502.0" stroke="url(#g21)" style="animation-delay:0.39s"/>
+<polygon points="360.0,510.0 357.2,502.0 362.8,502.0" fill="#f2d27a" stroke="#f2d27a" stroke-width=".3" stroke-linejoin="round"/>
+<path class="under" d="M590.0,474.0C590.0,492.0 360.0,492.0 360.0,502.0" stroke="url(#g22)" style="animation-delay:0.52s"/>
+<path class="flow" d="M590.0,474.0C590.0,492.0 360.0,492.0 360.0,502.0" stroke="url(#g22)" style="animation-delay:0.52s"/>
+<polygon points="360.0,510.0 357.2,502.0 362.8,502.0" fill="#f2d27a" stroke="#f2d27a" stroke-width=".3" stroke-linejoin="round"/>
+<path class="under" d="M300.0,482.0C300.0,496.0 130.0,496.0 130.0,502.0" stroke="url(#g23)" style="animation-delay:0.65s"/>
+<path class="flow" d="M300.0,482.0C300.0,496.0 130.0,496.0 130.0,502.0" stroke="url(#g23)" style="animation-delay:0.65s"/>
+<polygon points="130.0,510.0 127.2,502.0 132.8,502.0" fill="#f2d27a" stroke="#f2d27a" stroke-width=".3" stroke-linejoin="round"/>
+<path class="under" d="M420.0,482.0C420.0,496.0 590.0,496.0 590.0,502.0" stroke="url(#g24)" style="animation-delay:0.00s"/>
+<path class="flow" d="M420.0,482.0C420.0,496.0 590.0,496.0 590.0,502.0" stroke="url(#g24)" style="animation-delay:0.00s"/>
+<polygon points="590.0,510.0 587.2,502.0 592.8,502.0" fill="#f2d27a" stroke="#f2d27a" stroke-width=".3" stroke-linejoin="round"/>
+<rect x="10" y="594" width="700" height="176" rx="14" fill="#0b1117" fill-opacity=".55" stroke="#2dd4bf" stroke-opacity=".18"/>
+<rect x="24" y="603" width="94" height="20" rx="10" fill="#2dd4bf" fill-opacity=".14" stroke="url(#g5)" stroke-width=".8"/>
+<text class="cl" x="71" y="617" text-anchor="middle" fill="url(#g11)">SERVING</text>
+<rect x="195" y="632" width="330" height="46" rx="8" fill="url(#gFill)" stroke="url(#g5)" stroke-width="1" filter="url(#shadow)"/>
+<text class="t1" x="360.0" y="652.0" text-anchor="middle">NB07 — Dashboard datasets</text>
+<text class="t2" x="360.0" y="668.0" text-anchor="middle">5 datasets + api_payload_summary.json</text>
+<path class="under" d="M360.0,558.0C360.0,595.0 360.0,595.0 360.0,624.0" stroke="url(#g25)" style="animation-delay:0.13s"/>
+<path class="flow" d="M360.0,558.0C360.0,595.0 360.0,595.0 360.0,624.0" stroke="url(#g25)" style="animation-delay:0.13s"/>
+<polygon points="360.0,632.0 357.2,624.0 362.8,624.0" fill="#2dd4bf" stroke="#2dd4bf" stroke-width=".3" stroke-linejoin="round"/>
+<rect x="80" y="708" width="240" height="46" rx="8" fill="url(#gFill)" stroke="url(#g5)" stroke-width="1" filter="url(#shadow)"/>
+<text class="t1" x="200.0" y="728.0" text-anchor="middle">FastAPI (Render)</text>
+<text class="t2" x="200.0" y="744.0" text-anchor="middle">7 routes · /query = POST</text>
+<rect x="400" y="708" width="240" height="46" rx="8" fill="url(#gFill)" stroke="url(#g5)" stroke-width="1" filter="url(#shadow)"/>
+<text class="t1" x="520.0" y="728.0" text-anchor="middle">Streamlit (8 tabs)</text>
+<text class="t2" x="520.0" y="744.0" text-anchor="middle">production API · local Parquet</text>
+<path class="under" d="M300.0,678.0C300.0,693.0 200.0,693.0 200.0,700.0" stroke="url(#g26)" style="animation-delay:0.26s"/>
+<path class="flow" d="M300.0,678.0C300.0,693.0 200.0,693.0 200.0,700.0" stroke="url(#g26)" style="animation-delay:0.26s"/>
+<polygon points="200.0,708.0 197.2,700.0 202.8,700.0" fill="#2dd4bf" stroke="#2dd4bf" stroke-width=".3" stroke-linejoin="round"/>
+<path class="under" d="M420.0,678.0C420.0,693.0 520.0,693.0 520.0,700.0" stroke="url(#g27)" style="animation-delay:0.39s"/>
+<path class="dot" d="M420.0,678.0C420.0,693.0 520.0,693.0 520.0,700.0" stroke="url(#g27)" style="animation-delay:0.39s"/>
+<polygon points="520.0,708.0 517.2,700.0 522.8,700.0" fill="#2dd4bf" stroke="#2dd4bf" stroke-width=".3" stroke-linejoin="round"/>
+<path class="under" d="M400.0,731.0L328.0,731.0" stroke="url(#g28)" style="animation-delay:0.52s"/>
+<path class="flow" d="M400.0,731.0L328.0,731.0" stroke="url(#g28)" style="animation-delay:0.52s"/>
+<polygon points="320.0,731.0 328.0,728.2 328.0,733.8" fill="#2dd4bf" stroke="#2dd4bf" stroke-width=".3" stroke-linejoin="round"/>
+<text class="ft" x="360" y="726" text-anchor="middle">HTTP</text>
+<rect x="10" y="796" width="700" height="118" rx="14" fill="#0b1117" fill-opacity=".55" stroke="#b56cff" stroke-opacity=".18"/>
+<rect x="24" y="805" width="113" height="20" rx="10" fill="#b56cff" fill-opacity=".14" stroke="url(#g6)" stroke-width=".8"/>
+<text class="cl" x="80" y="819" text-anchor="middle" fill="url(#g12)">LLM · RAG</text>
+<rect x="24" y="832" width="156" height="46" rx="8" fill="url(#gFill)" stroke="url(#g6)" stroke-width="1" filter="url(#shadow)"/>
+<text class="t1" x="102.0" y="852.0" text-anchor="middle">Groq</text>
+<text class="t2" x="102.0" y="868.0" text-anchor="middle">gpt-oss-20b · primary</text>
+<rect x="196" y="832" width="156" height="46" rx="8" fill="url(#gFill)" stroke="url(#g6)" stroke-width="1" filter="url(#shadow)"/>
+<text class="t1" x="274.0" y="852.0" text-anchor="middle">Gemini</text>
+<text class="t2" x="274.0" y="868.0" text-anchor="middle">2.5 Flash</text>
+<rect x="368" y="832" width="156" height="46" rx="8" fill="url(#gFill)" stroke="url(#g6)" stroke-width="1" filter="url(#shadow)"/>
+<text class="t1" x="446.0" y="852.0" text-anchor="middle">NVIDIA · OpenRouter</text>
+<text class="t2" x="446.0" y="868.0" text-anchor="middle">1 key, many models</text>
+<rect x="540" y="832" width="156" height="46" rx="8" fill="url(#gFill)" stroke="url(#g6)" stroke-width="1" stroke-dasharray="4 3" filter="url(#shadow)"/>
+<text class="t1" x="618.0" y="852.0" text-anchor="middle">Ollama</text>
+<text class="t2" x="618.0" y="868.0" text-anchor="middle">local · qwen2.5:3b</text>
+<path class="under" d="M200.0,754.0C200.0,793.0 162.0,793.0 162.0,824.0" stroke="url(#g29)" style="animation-delay:0.65s"/>
+<path class="flow" d="M200.0,754.0C200.0,793.0 162.0,793.0 162.0,824.0" stroke="url(#g29)" style="animation-delay:0.65s"/>
+<polygon points="162.0,832.0 159.2,824.0 164.8,824.0" fill="#b56cff" stroke="#b56cff" stroke-width=".3" stroke-linejoin="round"/>
+<path class="under" d="M180.0,855.0L188.0,855.0" stroke="url(#g30)" style="animation-delay:0.00s"/>
+<path class="flow" d="M180.0,855.0L188.0,855.0" stroke="url(#g30)" style="animation-delay:0.00s"/>
+<polygon points="196.0,855.0 188.0,852.2 188.0,857.8" fill="#b56cff" stroke="#b56cff" stroke-width=".3" stroke-linejoin="round"/>
+<path class="under" d="M352.0,855.0L360.0,855.0" stroke="url(#g31)" style="animation-delay:0.13s"/>
+<path class="flow" d="M352.0,855.0L360.0,855.0" stroke="url(#g31)" style="animation-delay:0.13s"/>
+<polygon points="368.0,855.0 360.0,852.2 360.0,857.8" fill="#b56cff" stroke="#b56cff" stroke-width=".3" stroke-linejoin="round"/>
+<path class="under" d="M524.0,855.0L532.0,855.0" stroke="url(#g32)" style="animation-delay:0.26s"/>
+<path class="flow" d="M524.0,855.0L532.0,855.0" stroke="url(#g32)" style="animation-delay:0.26s"/>
+<polygon points="540.0,855.0 532.0,852.2 532.0,857.8" fill="#b56cff" stroke="#b56cff" stroke-width=".3" stroke-linejoin="round"/>
+<text class="ft" x="360.0" y="902" text-anchor="middle">RAG: top-5 titles · legal notice on every answer · no LLM: friendly «enter your API key» notice</text>
+<rect x="28" y="924" width="10" height="10" rx="3" fill="#00d2ff" fill-opacity=".85"/>
+<text class="t2" x="43" y="933">Sources</text>
+<rect x="106.4" y="924" width="10" height="10" rx="3" fill="#d28a4a" fill-opacity=".85"/>
+<text class="t2" x="121.4" y="933">Bronze</text>
+<rect x="178.60000000000002" y="924" width="10" height="10" rx="3" fill="#c7cdd8" fill-opacity=".85"/>
+<text class="t2" x="193.60000000000002" y="933">Silver</text>
+<rect x="250.8" y="924" width="10" height="10" rx="3" fill="#f2d27a" fill-opacity=".85"/>
+<text class="t2" x="265.8" y="933">Gold</text>
+<rect x="310.6" y="924" width="10" height="10" rx="3" fill="#2dd4bf" fill-opacity=".85"/>
+<text class="t2" x="325.6" y="933">Serving</text>
+<rect x="389.0" y="924" width="10" height="10" rx="3" fill="#b56cff" fill-opacity=".85"/>
+<text class="t2" x="404.0" y="933">LLM</text>
+<line x1="444.6" y1="929" x2="466.6" y2="929" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="0.1 4.2"/>
+<text class="t2" x="472.6" y="933">dotted / dashed box = optional</text>
+<text class="ft" x="360.0" y="954" text-anchor="middle">* FAISS optional: off on the free API plan (v1 mode: 0.40 TF-IDF / 0.60 BM25) · seed 42</text>
+<text class="ft" x="360.0" y="968" text-anchor="middle">deterministic retrieval, not generation</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxNWIzMDc2Ni0yZGRkLTQ3ZmQtOTZmYS0xYzFhYzllOGIyMjUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNX8qaRf006h4mA9r7CTcegAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0NzEzNGU0OS0yZTRlLTQ2MTgtYjc4ZC1hODUxMjM3NDQwNTNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoCQ4HFBZ+SX2EHz+tPOYM9gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg33hrkEo41VT2Kpq1jZ+4POuTXjfPoG1P7jyIUXBw79ukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGJkxP90jOnT4fNRrst80TYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIO68ojzm9SMeXG4HVvlRc8dL+GeeaLToACGBzadknqKvZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GV74Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE1YjMwNzY2LTJkZGQtNDdmZC05NmZhLTFjMWFjOWU4YjIyNS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmViNWJhMmQzLTQwMTEtNDdhNC1iMzMzLWIwYTBiZDE5YzBkY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDfeGuQSjjVVPYqmrWNn7g865NeN8+gbU/uPIhRcHDv26JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgghc+91oeSCKkaeuPsXii5oElD3VJAm7eLiDN63RPZ01eiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggHMMA6yG0O3jVvhaW4bWZgSHZcrqav5mQKYKrbG9Nkyp0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQH3I4Xxxv9+dTgg4RGGdXTUYooHZpYl5VvgE9IyXBCd2pOMkz8/OrUdpI0DYbTd8h6xNT7LxYFzLppBjbiOjg1w=</c2pa:manifest></metadata></svg>
