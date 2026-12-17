@@ -1,0 +1,42 @@
+services:
+  - type: web
+    name: fii-intelligence-api
+    runtime: python
+    plan: free
+    region: oregon
+    branch: main
+    rootDir: .
+    buildCommand: "pip install --upgrade pip && pip install -r requirements-api.txt"
+    startCommand: "uvicorn api.app:app --host 0.0.0.0 --port $PORT"
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      # Camada 3 (FAISS+SentenceTransformer) — desligada por padrão no tier
+      # free (512MB RAM). Ligue para "true" apenas em planos Starter+ (2GB+).
+      - key: ENABLE_SEMANTIC_SEARCH
+        value: "false"
+      # CORS — troque "*" pela URL real do Streamlit Cloud após o deploy do
+      # dashboard, ex: "https://fii-intelligence.streamlit.app"
+      - key: ALLOWED_ORIGINS
+        value: "*"
+      - key: LOG_LEVEL
+        value: "INFO"
+      # Secret — defina manualmente no Render Dashboard (Environment > Secret
+      # Files ou Environment Variables). Nunca commitar a chave real aqui.
+      - key: GROQ_API_KEY
+        sync: false
+      # Fallback automático do chatbot se Groq sofrer rate-limit/indisponibilidade.
+      # Gratuito, sem cartão — https://aistudio.google.com (Get API key).
+      - key: GEMINI_API_KEY
+        sync: false
+      # NOTA: o terceiro nivel de fallback do chatbot (Ollama local, ver
+      # dashboard/chatbot/groq_client.py) nao se aplica a este deploy — o
+      # tier free do Render (512MB RAM) nao roda modelos locais. Sem
+      # OLLAMA_BASE_URL/OLLAMA_MODEL configuradas aqui, o codigo usa os
+      # defaults (localhost:11434) e a tentativa falha rapido, sem custo
+      # perceptivel de latencia. Ollama e pensado para uso local/dev, ou
+      # para uma instancia paga com RAM suficiente rodando o proprio Ollama.
