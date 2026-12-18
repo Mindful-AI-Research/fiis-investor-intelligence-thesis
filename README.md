@@ -193,12 +193,12 @@ $$\Large {\textbf{\color{#009C3B} NLP} \space \textbf{\color{gray} •} \space \
 #### <p align="center">  🛸๋ My Contacts [Hub](https://linktr.ee/fabianacampanari)
 
 
-<br>
+<br><br>
 
 ### <p align="center"> <img src="https://github.com/user-attachments/assets/2676a499-a21c-483f-982e-238b19be1e5e" />
 
 
-<br><br>
+<br><br><br>
 
 <p align="center">  ────────────── ⊹🔭๋ ──────────────
 
