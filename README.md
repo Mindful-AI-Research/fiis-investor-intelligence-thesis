@@ -16,13 +16,13 @@
 
 <!-- ========= START REPO TITLE ========= -->
 ## <p align="center"> 🇧🇷 [Investor Intelligence Platform for Brazilian REITs (FIIs)]() -  </p>
+
 ### <p align="center"> AI-Powered Market Intelligence · Behavioral Analytics · Sentiment Analysis </p>
 
 <br>
 
-<p align="center">
-End-to-end AI infrastructure transforming unstructured financial data into actionable intelligence for Brazilian REITs (FIIs).
-</p>
+### <p align="center"> End-to-end AI infrastructure transforming unstructured financial data into actionable intelligence for Brazilian REITs (FIIs).
+<
 
 <br><br>
 
@@ -81,9 +81,6 @@ $$\Large {\textbf{\color{#009C3B} NLP} \space \textbf{\color{gray} •} \space \
 <br><br>
 <!-- ========= END SPONSOR BADGE ========= -->
 
-
-
-<!-- ========= END SPONSOR BADGE ========= -->
 
 <!-- ========= START PUC GIF ========= -->
 <p align="center">
