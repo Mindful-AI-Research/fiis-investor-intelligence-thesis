@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Finance Architecture Diagram</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="light"] {
+      --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+      --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+      --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+      --text-lg: clamp(1.125rem, 1rem + 0.75vw, 1.5rem);
+      --text-xl: clamp(1.5rem, 1.2rem + 1.25vw, 2.25rem);
+      --text-2xl: clamp(2rem, 1.2rem + 2.5vw, 3.5rem);
+      --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
+      --space-5: 1.25rem; --space-6: 1.5rem; --space-8: 2rem; --space-10: 2.5rem;
+      --space-12: 3rem; --space-16: 4rem; --space-20: 5rem;
+      --color-bg: #f7f6f2; --color-surface: #f9f8f5; --color-surface-2: #fbfbf9;
+      --color-border: #d4d1ca; --color-text: #28251d; --color-text-muted: #7a7974;
+      --color-primary: #01696f; --color-primary-hover: #0c4e54; --color-primary-highlight: #cedcd8;
+      --color-blue: #006494; --color-gold: #d19900; --color-success: #437a22;
+      --radius-md: 0.5rem; --radius-lg: 0.75rem; --radius-xl: 1rem; --radius-full: 9999px;
+      --shadow-sm: 0 1px 2px rgba(0,0,0,.06); --shadow-md: 0 6px 24px rgba(0,0,0,.10); --shadow-lg: 0 18px 50px rgba(0,0,0,.14);
+      --font-body: 'Inter', sans-serif; --font-display: 'Inter', sans-serif;
+    }
+    [data-theme="dark"] {
+      --color-bg: #171614; --color-surface: #1c1b19; --color-surface-2: #201f1d;
+      --color-border: #393836; --color-text: #cdccca; --color-text-muted: #94928f;
+      --color-primary: #4f98a3; --color-primary-hover: #227f8b; --color-primary-highlight: #313b3b;
+      --color-blue: #5591c7; --color-gold: #e8af34; --color-success: #6daa45;
+      --shadow-sm: 0 1px 2px rgba(0,0,0,.2); --shadow-md: 0 6px 24px rgba(0,0,0,.3); --shadow-lg: 0 18px 50px rgba(0,0,0,.38);
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+    body{min-height:100dvh;font-family:var(--font-body);font-size:var(--text-base);line-height:1.6;background:radial-gradient(circle at top, rgba(79,152,163,.12), transparent 28%), var(--color-bg);color:var(--color-text);}
+    .page{max-width:1280px;margin:0 auto;padding:var(--space-8) var(--space-4) var(--space-16)}
+    .topbar{display:flex;justify-content:space-between;align-items:center;gap:var(--space-4);margin-bottom:var(--space-10)}
+    .brand{display:flex;align-items:center;gap:var(--space-3)}
+    .logo{width:42px;height:42px;border-radius:14px;border:1px solid rgba(255,255,255,.12);display:grid;place-items:center;background:linear-gradient(135deg, rgba(79,152,163,.18), rgba(85,145,199,.1));box-shadow:var(--shadow-sm)}
+    .logo svg{width:24px;height:24px;color:var(--color-primary)}
+    .eyebrow{font-size:var(--text-xs);text-transform:uppercase;letter-spacing:.14em;color:var(--color-text-muted)}
+    h1{font-family:var(--font-display);font-size:var(--text-2xl);line-height:1.05;max-width:14ch}
+    .subtitle{margin-top:var(--space-3);max-width:68ch;color:var(--color-text-muted)}
+    .theme-toggle{min-width:44px;min-height:44px;border-radius:var(--radius-full);border:1px solid rgba(255,255,255,.12);display:grid;place-items:center;background:var(--color-surface);color:var(--color-text);box-shadow:var(--shadow-sm)}
+    .hero{display:grid;gap:var(--space-6);margin-bottom:var(--space-10)}
+    .meta{display:flex;flex-wrap:wrap;gap:var(--space-3)}
+    .chip{padding:.55rem .85rem;border-radius:var(--radius-full);border:1px solid rgba(255,255,255,.1);background:rgba(79,152,163,.08);font-size:var(--text-sm);color:var(--color-text)}
+    .canvas{position:relative;background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));border:1px solid rgba(255,255,255,.08);border-radius:28px;padding:var(--space-8);box-shadow:var(--shadow-lg);overflow:hidden}
+    .canvas::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);background-size:28px 28px;mask-image:linear-gradient(to bottom, rgba(0,0,0,.65), transparent);pointer-events:none}
+    .flow{position:relative;display:grid;gap:var(--space-8);z-index:1}
+    .row{display:grid;gap:var(--space-6);align-items:center}
+    .row.top{grid-template-columns:repeat(5,1fr)}
+    .row.bottom{grid-template-columns:1.2fr 1fr 1.2fr}
+    .card{position:relative;background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:var(--space-5);min-height:132px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow-md)}
+    .card::after{content:"";position:absolute;inset:auto 16px 0 16px;height:1px;background:linear-gradient(90deg, transparent, rgba(79,152,163,.35), transparent)}
+    .icon{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:rgba(79,152,163,.1);color:var(--color-primary);border:1px solid rgba(79,152,163,.18)}
+    .icon svg{width:22px;height:22px}
+    .card h2{font-size:var(--text-lg);line-height:1.1;margin-top:var(--space-4)}
+    .card p{font-size:var(--text-sm);color:var(--color-text-muted);max-width:32ch}
+    .badge{display:inline-flex;align-items:center;gap:.4rem;padding:.35rem .65rem;border-radius:var(--radius-full);background:rgba(255,255,255,.05);font-size:var(--text-xs);text-transform:uppercase;letter-spacing:.08em;color:var(--color-text-muted);width:max-content}
+    .stage-1 .icon{background:rgba(232,175,52,.12);color:var(--color-gold);border-color:rgba(232,175,52,.2)}
+    .stage-2 .icon{background:rgba(79,152,163,.12);color:var(--color-primary)}
+    .stage-3 .icon{background:rgba(109,170,69,.12);color:var(--color-success);border-color:rgba(109,170,69,.2)}
+    .connector-layer{position:absolute;inset:0;pointer-events:none;z-index:0}
+    .connector-layer svg{width:100%;height:100%}
+    .foot{margin-top:var(--space-8);display:grid;grid-template-columns:1.2fr .8fr;gap:var(--space-6)}
+    .panel{background:var(--color-surface);border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:var(--space-5)}
+    .panel h3{font-size:var(--text-lg);margin-bottom:var(--space-3)}
+    .panel p,.panel li{font-size:var(--text-sm);color:var(--color-text-muted)}
+    .legend{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-3)}
+    .legend .item{display:flex;align-items:center;gap:.55rem;padding:.8rem 1rem;border-radius:16px;background:var(--color-surface-2);border:1px solid rgba(255,255,255,.08)}
+    .dot{width:12px;height:12px;border-radius:999px}
+    .dot.gold{background:var(--color-gold)} .dot.teal{background:var(--color-primary)} .dot.green{background:var(--color-success)}
+    ul{list-style:none;display:grid;gap:.7rem}
+    @media (max-width: 980px){
+      .row.top,.row.bottom,.foot,.legend{grid-template-columns:1fr 1fr}
+      .row.top .card:last-child,.row.bottom .card:last-child,.foot > *:last-child,.legend .item:last-child{grid-column:1/-1}
+      h1{max-width:100%}
+    }
+    @media (max-width: 680px){
+      .page{padding:var(--space-5)}
+      .topbar{align-items:flex-start}
+      .row.top,.row.bottom,.foot,.legend{grid-template-columns:1fr}
+      .canvas{padding:var(--space-5)}
+      .card{min-height:unset}
+      .connector-layer{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo" aria-label="AI Finance logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 16 12 4l8 12"/>
+            <path d="M7.5 16h9"/>
+            <circle cx="12" cy="16" r="3.2"/>
+          </svg>
+        </div>
+        <div>
+          <div class="eyebrow">Architecture Diagram</div>
+          <strong>AI Finance Incidents</strong>
+        </div>
+      </div>
+      <button class="theme-toggle" data-theme-toggle aria-label="Switch theme">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>End-to-end MLOps view for AI incidents in financial services</h1>
+        <p class="subtitle">This visual implementation translates the project’s system architecture into a clean presentation layer, showing how data sources move through ingestion, processing, model storage, inference, and dashboard consumption.</p>
+      </div>
+      <div class="meta">
+        <span class="chip">Data sources → ingestion → feature store</span>
+        <span class="chip">Training pipeline + model registry</span>
+        <span class="chip">Flask inference API + Streamlit dashboard</span>
+      </div>
+    </section>
+
+    <section class="canvas" aria-label="System architecture diagram">
+      <div class="connector-layer" aria-hidden="true">
+        <svg viewBox="0 0 1200 720" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="lineA" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="rgba(232,175,52,0.15)"/>
+              <stop offset="45%" stop-color="rgba(79,152,163,0.85)"/>
+              <stop offset="100%" stop-color="rgba(79,152,163,0.08)"/>
+            </linearGradient>
+            <linearGradient id="lineB" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="rgba(109,170,69,0.15)"/>
+              <stop offset="55%" stop-color="rgba(79,152,163,0.85)"/>
+              <stop offset="100%" stop-color="rgba(109,170,69,0.12)"/>
+            </linearGradient>
+            <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+              <path d="M0,0 L10,5 L0,10 z" fill="rgba(79,152,163,.85)"/>
+            </marker>
+          </defs>
+          <path d="M140 162 C 215 162, 205 162, 280 162" stroke="url(#lineA)" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+          <path d="M372 162 C 447 162, 437 162, 512 162" stroke="url(#lineA)" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+          <path d="M604 162 C 679 162, 669 162, 744 162" stroke="url(#lineA)" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+          <path d="M836 162 C 911 162, 901 162, 976 162" stroke="url(#lineA)" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+          <path d="M860 238 C 860 322, 760 356, 650 392" stroke="url(#lineB)" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+          <path d="M520 238 C 520 322, 430 356, 332 392" stroke="url(#lineB)" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+          <path d="M332 458 C 405 458, 462 458, 534 458" stroke="url(#lineB)" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+          <path d="M666 458 C 742 458, 815 458, 892 458" stroke="url(#lineB)" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+        </svg>
+      </div>
+
+      <div class="flow">
+        <div class="row top">
+          <article class="card stage-1">
+            <div class="badge">Stage 1</div>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h10M4 17h7"/></svg></div>
+            <div>
+              <h2>Data Sources</h2>
+              <p>AIID APIs, Kaggle CSV, and external incident repositories.</p>
+            </div>
+          </article>
+          <article class="card stage-1">
+            <div class="badge">Stage 1</div>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18"/><path d="M12 3v18"/></svg></div>
+            <div>
+              <h2>Data Ingestion</h2>
+              <p>Collection, extraction, fallback handling, and reproducible loading.</p>
+            </div>
+          </article>
+          <article class="card stage-2">
+            <div class="badge">Stage 2</div>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16v12H4z"/><path d="M8 10h8M8 14h5"/></svg></div>
+            <div>
+              <h2>Processing & Enrichment</h2>
+              <p>Cleaning, semantic rules, derived variables, and structured features.</p>
+            </div>
+          </article>
+          <article class="card stage-2">
+            <div class="badge">Stage 2</div>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 18V6l8-3 8 3v12l-8 3-8-3Z"/></svg></div>
+            <div>
+              <h2>Feature Store</h2>
+              <p>Processed CSV and analytical datasets used across notebooks and API flows.</p>
+            </div>
+          </article>
+          <article class="card stage-3">
+            <div class="badge">Stage 3</div>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 19V9"/><path d="M12 19V5"/><path d="M19 19v-8"/></svg></div>
+            <div>
+              <h2>Training Pipeline</h2>
+              <p>Notebook-based modeling with scikit-learn and XGBoost experimentation.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="row bottom">
+          <article class="card stage-3">
+            <div class="badge">Artifacts</div>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div>
+            <div>
+              <h2>Model Registry & Store</h2>
+              <p>Serialized .pkl assets and feature schemas persisted for reuse.</p>
+            </div>
+          </article>
+          <article class="card stage-2">
+            <div class="badge">Serving</div>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></div>
+            <div>
+              <h2>Inference API</h2>
+              <p>Flask endpoints expose incidents, stats, and prediction services.</p>
+            </div>
+          </article>
+          <article class="card stage-1">
+            <div class="badge">Consumption</div>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8"/></svg></div>
+            <div>
+              <h2>Presentation Layer</h2>
+              <p>Streamlit dashboard for KPI exploration, model views, and AI assistant access.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="foot">
+      <div class="panel">
+        <h3>Flow interpretation</h3>
+        <p>The top lane represents data movement from source acquisition to feature preparation and model training. The lower lane shows how trained artifacts and warehouse-ready structures feed a Flask inference layer, which is then consumed by the Streamlit presentation interface.</p>
+      </div>
+      <div class="panel">
+        <h3>Legend</h3>
+        <div class="legend">
+          <div class="item"><span class="dot gold"></span><span>Acquisition</span></div>
+          <div class="item"><span class="dot teal"></span><span>Processing</span></div>
+          <div class="item"><span class="dot green"></span><span>Modeling</span></div>
+        </div>
+        <ul style="margin-top:1rem">
+          <li>Responsive layout for desktop and mobile.</li>
+          <li>Dark/light mode toggle included.</li>
+          <li>Standalone HTML ready for embedding or export.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    (function(){
+      const t=document.querySelector('[data-theme-toggle]');
+      const r=document.documentElement;
+      let d=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+      r.setAttribute('data-theme', d);
+      const icon = () => d==='dark'
+        ? '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
+        : '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+      t.innerHTML = icon();
+      t.addEventListener('click', ()=>{ d=d==='dark'?'light':'dark'; r.setAttribute('data-theme', d); t.innerHTML=icon(); t.setAttribute('aria-label','Switch to '+(d==='dark'?'light':'dark')+' mode'); });
+    })();
+  </script>
+</body>
+</html>
